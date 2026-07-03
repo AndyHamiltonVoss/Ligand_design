@@ -1,0 +1,6 @@
+numpy>=1.25
+pandas>=2.1
+
+# Optional integration packages for real Boltz-2 and OpenFE support
+# boltz-2-sdk>=0.1
+# openfe>=0.1

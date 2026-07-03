@@ -1,0 +1,14 @@
+[project]
+name = "ligand_design"
+version = "0.1.0"
+description = "A reinforcement learning framework for ligand selection with Boltz-2 and OpenFE ABFE."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.25",
+    "pandas>=2.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
